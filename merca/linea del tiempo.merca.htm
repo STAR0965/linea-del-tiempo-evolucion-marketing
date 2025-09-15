@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evolución de la Mercadotecnia</title>
+    <style>
+        body {
+            font-family: 'jokerman', sans-serif;
+            background:linear-gradient(to right,#fce4ec,#e1f5fe,#D8BFD8);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        h1 {
+            font-size: 3em;
+            font-weight: bold;
+            margin: 30px 0;
+            background: linear-gradient(to right, #9d7cb3, #7ac5cd);
+            -webkit-background-clip: text;
+            color: transparent;
+            text-align: center;
+        }
+
+        .timeline-container {
+            width: 80%;
+            padding: 20px 0;
+        }
+
+        .timeline {
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            width: 5px;
+            background: #ccc;
+            transform: translateX(-50%);
+        }
+
+        .event {
+            margin: 20px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+        }
+
+        .event:nth-child(odd) {
+            flex-direction: row-reverse;
+        }
+
+        .event:nth-child(odd) .info-box {
+            left: 0;
+            text-align: right;
+        }
+
+        .icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            z-index: 1;
+            color: white;
+            font-weight: bold;
+            font-size: 0.9em;
+            text-align: center;
+            word-wrap: break-word;
+            padding: 5px;
+        }
+
+        .info-box {
+            position: relative;
+            width: 60%;
+            padding: 60px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            display: none;
+            z-index: 2;
+            text-align: left;
+            word-wrap: break-word;
+        }
+
+        .info-box h3 {
+            margin-top: 0;
+            color: #333;
+        }
+
+        .info-box p {
+            color: #666;
+        }
+
+        /* Estilo para la línea en forma de "S" */
+        .event:nth-child(even) {
+            margin-left: 50%;
+            padding-left: 20px;
+        }
+
+        .event:nth-child(odd) {
+            margin-right: 50%;
+            padding-right: 20px;
+        }
+
+        .event:nth-child(even)::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: -30px;
+            width: 20px;
+            height: 5px;
+            background: #ccc;
+            transform: translateY(-50%);
+        }
+
+        .event:nth-child(odd)::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            right: -30px;
+            width: 20px;
+            height: 5px;
+            background: #ccc;
+            transform: translateY(-50%);
+        }
+
+        /* Colores de los iconos y fondos de los info-box */
+        .color-1 { background-color: #e57373; }
+        .bg-color-1 { background-color: #fbe9e7; }
+
+        .color-2 { background-color: #ff8a65; }
+        .bg-color-2 { background-color: #fbe9e7; }
+
+        .color-3 { background-color: #ffd54f; }
+        .bg-color-3 { background-color: #fffde7; }
+
+        .color-4 { background-color: #81c784; }
+        .bg-color-4 { background-color: #f1f8e9; }
+
+        .color-5 { background-color: #4fc3f7; }
+        .bg-color-5 { background-color: #e1f5fe; }
+
+        .color-6 { background-color: #7986cb; }
+        .bg-color-6 { background-color: #e8eaf6; }
+
+        .color-7 { background-color: #ba68c8; }
+        .bg-color-7 { background-color: #f3e5f5; }
+
+        .color-8 { background-color: #f06292; }
+        .bg-color-8 { background-color: #fce4ec; }
+    </style>
+</head>
+
+<body>
+    <h1>Evolución de la Mercadotecnia</h1>
+
+    <div class="timeline-container">
+        <div class="timeline">
+
+            <!-- Prehistoria -->
+            <div class="event">
+                <div class="icon color-1" onclick="toggleInfo(this)">Prehistoria</div>
+                <div class="info-box bg-color-1">
+                    <h3>Prehistoria: Trueque</h3>
+                    <p>Intercambio directo de bienes y servicios, la forma más antigua de comercio y base del marketing.</p>
+                </div>
+            </div>
+
+            <!-- Época Egipcia -->
+            <div class="event">
+                <div class="icon color-2" onclick="toggleInfo(this)">Época Egipcia</div>
+                <div class="info-box bg-color-2">
+                    <h3>Época Egipcia</h3>
+                    <p>Reconocimiento temprano de la necesidad de satisfacer demandas a través de productos, marcando un punto de partida en la historia del marketing.</p>
+                </div>
+            </div>
+
+            <!-- Siglo VII a.C. -->
+            <div class="event">
+                <div class="icon color-3" onclick="toggleInfo(this)">Siglo VII a.C.</div>
+                <div class="info-box bg-color-3">
+                    <h3>Siglo VII a.C.: Invención de la moneda</h3>
+                    <p>Facilita el intercambio comercial y sienta las bases para las transacciones de marketing.</p>
+                </div>
+            </div>
+
+            <!-- 1450 -->
+            <div class="event">
+                <div class="icon color-4" onclick="toggleInfo(this)">1450</div>
+                <div class="info-box bg-color-4">
+                    <h3>1450: Invención de la Imprenta por Gutenberg</h3>
+                    <p>Permite la difusión masiva de información, revolucionando la publicidad y el marketing.</p>
+                </div>
+            </div>
+
+            <!-- 1922 -->
+            <div class="event">
+                <div class="icon color-5" onclick="toggleInfo(this)">1922</div>
+                <div class="info-box bg-color-5">
+                    <h3>1922: Aparición de la Radio</h3>
+                    <p>Primer anuncio radiofónico, transformando la forma en que las marcas se comunican con el público.</p>
+                </div>
+            </div>
+
+            <!-- 1926 -->
+            <div class="event">
+                <div class="icon color-6" onclick="toggleInfo(this)">1926</div>
+                <div class="info-box bg-color-6">
+                    <h3>1926: Surgimiento de la Televisión</h3>
+                    <p>Añade un componente visual a la publicidad y permite a las marcas mostrar sus productos de manera más efectiva.</p>
+                </div>
+            </div>
+
+            <!-- 1946 -->
+            <div class="event">
+                <div class="icon color-7" onclick="toggleInfo(this)">1946</div>
+                <div class="info-box bg-color-7">
+                    <h3>1946: Llegada del Teléfono</h3>
+                    <p>Da inicio al telemarketing, permitiendo una comunicación más directa con los consumidores.</p>
+                </div>
+            </div>
+
+            <!-- 1960 -->
+            <div class="event">
+                <div class="icon color-8" onclick="toggleInfo(this)">1960</div>
+                <div class="info-box bg-color-8">
+                    <h3>1960: Primera Definición Formal de Marketing</h3>
+                    <p>Se acuña la primera definición formal, estableciendo un marco conceptual para la disciplina.</p>
+                </div>
+            </div>
+
+            <!-- 1964 -->
+            <div class="event">
+                <div class="icon color-1" onclick="toggleInfo(this)">1964</div>
+                <div class="info-box bg-color-1">
+                    <h3>1964: Introducción de las 4 P del Marketing</h3>
+                    <p>McCarthy introduce las 4 P (producto, precio, distribución y promoción), modelo fundamental para las estrategias.</p>
+                </div>
+            </div>
+
+            <!-- 1979 -->
+            <div class="event">
+                <div class="icon color-2" onclick="toggleInfo(this)">1979</div>
+                <div class="info-box bg-color-2">
+                    <h3>1979: Creación de los Emoticones</h3>
+                    <p>Kevin Mackenzie crea los emoticones, impactando la comunicación emocional en línea.</p>
+                </div>
+            </div>
+
+            <!-- 1981 -->
+            <div class="event">
+                <div class="icon color-3" onclick="toggleInfo(this)">1981</div>
+                <div class="info-box bg-color-3">
+                    <h3>1981: Llegada de los Ordenadores Personales</h3>
+                    <p>Transforma el panorama del marketing, permitiendo mayor eficiencia y personalización.</p>
+                </div>
+            </div>
+
+            <!-- Década de 1990 -->
+            <div class="event">
+                <div class="icon color-4" onclick="toggleInfo(this)">Década 1990</div>
+                <div class="info-box bg-color-4">
+                    <h3>Década de 1990: Desarrollo de Internet y Marketing Digital</h3>
+                    <p>Permite una interconexión global y el surgimiento de motores de búsqueda. Se acuña el término "Marketing Digital".</p>
+                </div>
+            </div>
+
+            <!-- 1994 -->
+            <div class="event">
+                <div class="icon color-5" onclick="toggleInfo(this)">1994</div>
+                <div class="info-box bg-color-5">
+                    <h3>1994: Primer Caso de Spam Comercial</h3>
+                    <p>Primer caso a través del comercio electrónico, subrayando la necesidad de ética en el marketing digital.</p>
+                </div>
+            </div>
+
+            <!-- 1995-1997 -->
+            <div class="event">
+                <div class="icon color-6" onclick="toggleInfo(this)">1995-1997</div>
+                <div class="info-box bg-color-6">
+                    <h3>1995-1997: Surgimiento del SEO</h3>
+                    <p>Nace el concepto de Search Engine Optimization (SEO), optimización de motores de búsqueda.</p>
+                </div>
+            </div>
+
+            <!-- 1997 -->
+            <div class="event">
+                <div class="icon color-7" onclick="toggleInfo(this)">1997</div>
+                <div class="info-box bg-color-7">
+                    <h3>1997: Aparición de la Primera Red Social</h3>
+                    <p>SixDegrees, un precursor de las plataformas de redes sociales modernas.</p>
+                </div>
+            </div>
+
+            <!-- 1998 -->
+            <div class="event">
+                <div class="icon color-8" onclick="toggleInfo(this)">1998</div>
+                <div class="info-box bg-color-8">
+                    <h3>1998: Desarrollo del Blogging</h3>
+                    <p>Se desarrolla el concepto de "blogging", contribuyendo a la creación de contenido y la comunidad.</p>
+                </div>
+            </div>
+
+            <!-- Década de 2000 -->
+            <div class="event">
+                <div class="icon color-1" onclick="toggleInfo(this)">Década 2000</div>
+                <div class="info-box bg-color-1">
+                    <h3>Década de 2000: Auge de las Redes Sociales</h3>
+                    <p>El auge de Facebook, Twitter, marca el florecimiento del marketing digital e interacción directa.</p>
+                </div>
+            </div>
+
+            <!-- 2000 -->
+            <div class="event">
+                <div class="icon color-2" onclick="toggleInfo(this)">2000</div>
+                <div class="info-box bg-color-2">
+                    <h3>2000: Lanzamiento de PPC/AdWords</h3>
+                    <p>Revoluciona la publicidad en línea, permitiendo a las empresas pagar por la ubicación de anuncios.</p>
+                </div>
+            </div>
+
+            <!-- 2003 -->
+            <div class="event">
+                <div class="icon color-3" onclick="toggleInfo(this)">2003</div>
+                <div class="info-box bg-color-3">
+                    <h3>2003: Lanzamiento de Google AdSense, LinkedIn y MySpace</h3>
+                    <p>Permite a los propietarios de sitios web monetizar su contenido mostrando anuncios relevantes. Expansión de las redes sociales.</p>
+                </div>
+            </div>
+
+            <!-- 2004 -->
+            <div class="event">
+                <div class="icon color-4" onclick="toggleInfo(this)">2004</div>
+                <div class="info-box bg-color-4">
+                    <h3>2004: Creación de Facebook</h3>
+                    <p>Mark Zuckerberg crea Facebook, transformando la comunicación y el marketing en línea.</p>
+                </div>
+            </div>
+
+            <!-- 2005 -->
+            <div class="event">
+                <div class="icon color-5" onclick="toggleInfo(this)">2005</div>
+                <div class="info-box bg-color-5">
+                    <h3>2005: Creación de YouTube</h3>
+                    <p>Permite compartir videos y crea nuevas oportunidades para el marketing de contenidos.</p>
+                </div>
+            </div>
+
+            <!-- 2006 -->
+            <div class="event">
+                <div class="icon color-6" onclick="toggleInfo(this)">2006</div>
+                <div class="info-box bg-color-6">
+                    <h3>2006: Lanzamiento de Twitter</h3>
+                    <p>Introduce el microblogging y la comunicación en tiempo real.</p>
+                </div>
+            </div>
+
+            <!-- 2007 -->
+            <div class="event">
+                <div class="icon color-7" onclick="toggleInfo(this)">2007</div>
+                <div class="info-box bg-color-7">
+                    <h3>2007: Lanzamiento de Tumblr</h3>
+                    <p>Plataforma que permite crear blogs o bitácoras personales.</p>
+                </div>
+            </div>
+
+            <!-- 2008: Creación de la App Store -->
+            <div class="event">
+                <div class="icon color-8" onclick="toggleInfo(this)">2008</div>
+                <div class="info-box bg-color-8">
+                    <h3>2008: Creación de la App Store</h3>
+                    <p>Apple crea la App Store, iniciando la revolución de los dispositivos móviles y el marketing de aplicaciones.</p>
+                </div>
+            </div>
+
+            <!-- 2010: Lanzamiento de Instagram -->
+            <div class="event">
+                <div class="icon color-1" onclick="toggleInfo(this)">2010</div>
+                <div class="info-box bg-color-1">
+                    <h3>2010: Lanzamiento de Instagram</h3>
+                    <p>Red social centrada en compartir imágenes y videos.</p>
+                </div>
+            </div>
+
+            <!-- 2011: Lanzamiento de Google Panda y Google+ -->
+            <div class="event">
+                <div class="icon color-2" onclick="toggleInfo(this)">2011</div>
+                <div class="info-box bg-color-2">
+                    <h3>2011: Lanzamiento de Google Panda y Google+</h3>
+                    <p>Influye en las estrategias de SEO y redes sociales.</p>
+                </div>
+            </div>
+
+            <!-- 2012: Facebook alcanza mil millones de usuarios -->
+            <div class="event">
+                <div class="icon color-3" onclick="toggleInfo(this)">2012</div>
+                <div class="info-box bg-color-3">
+                    <h3>2012: Facebook alcanza mil millones de usuarios</h3>
+                    <p>Demuestra el dominio de las redes sociales en el marketing.</p>
+                </div>
+            </div>
+
+            <!-- 2013: Yahoo! adquiere Tumblr -->
+            <div class="event">
+                <div class="icon color-4" onclick="toggleInfo(this)">2013</div>
+                <div class="info-box bg-color-4">
+                    <h3>2013: Yahoo! adquiere Tumblr</h3>
+                    <p>Muestra la importancia de las plataformas de blogs en el marketing.</p>
+                </div>
+            </div>
+
+            <!-- 2014: Facebook adquiere WhatsApp -->
+            <div class="event">
+                <div class="icon color-5" onclick="toggleInfo(this)">2014</div>
+                <div class="info-box bg-color-5">
+                    <h3>2014: Facebook adquiere WhatsApp</h3>
+                    <p>Destaca la importancia de las aplicaciones de mensajería en el marketing.</p>
+                </div>
+            </div>
+
+            <!-- 2015: Lanzamiento de Periscope -->
+            <div class="event">
+                <div class="icon color-6" onclick="toggleInfo(this)">2015</div>
+                <div class="info-box bg-color-6">
+                    <h3>2015: Lanzamiento de Periscope</h3>
+                    <p>Primera red social de videos en vivo.</p>
+                </div>
+            </div>
+
+            <!-- Presente: Evolución continua -->
+            <div class="event">
+                <div class="icon color-7" onclick="toggleInfo(this)">Presente</div>
+                <div class="info-box bg-color-7">
+                    <h3>Presente: Evolución continua</h3>
+                    <p>El marketing se adapta constantemente a los avances tecnológicos.</p>
+                </div>
+            </div>
+
+            <!-- Marketing 1.0, 2.0, 3.0, 4.0 -->
+            <div class="event">
+                <div class="icon color-8" onclick="toggleInfo(this)">Marketing 1.0-4.0</div>
+                <div class="info-box bg-color-8">
+                    <h3>Marketing 1.0, 2.0, 3.0, 4.0</h3>
+                    <p>
+                        <b>Marketing 1.0:</b> Centrado en el producto.<br>
+                        <b>Marketing 2.0:</b> Centrado en el consumidor.<br>
+                        <b>Marketing 3.0:</b> Centrado en fomentar valores para cambiar el mundo.<br>
+                        <b>Marketing 4.0:</b> Construcción de lazos mediante la colaboración.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 4C y 4P del Marketing -->
+            <div class="event">
+                <div class="icon color-1" onclick="toggleInfo(this)">4C y 4P</div>
+                <div class="info-box bg-color-1">
+                    <h3>4C y 4P del Marketing</h3>
+                    <p>
+                        <b>4C:</b> Consumidor, Costo, Conveniencia, Comunicación.<br>
+                        <b>4P:</b> Producto, Plaza, Promoción, Precio.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        function toggleInfo(element) {
+            const infoBox = element.nextElementSibling;
+            let allInfoBoxes = document.querySelectorAll('.info-box');
+
+            // Si el info-box está visible, lo ocultamos
+            if (infoBox.style.display === "block") {
+                infoBox.style.display = "none";
+                return;
+            }
+
+            // Ocultamos todos los info-box
+            allInfoBoxes.forEach(box => {
+                box.style.display = "none";
+            });
+
+            // Mostramos el info-box seleccionado
+            infoBox.style.display = "block";
+        }
+    </script>
+</body>
+
+</html>
